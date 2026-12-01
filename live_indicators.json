@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-30T21:09:39.218676",
+  "fecha": "2026-12-01T15:43:14.713719",
   "version": "v6-sii",
   "indicadores": {
     "uf": {
@@ -14,9 +14,10 @@
       "label": "UTM",
       "unidad": "$",
       "tipo": "precio",
-      "valor": 72440.0,
-      "fecha": "2026-11-01",
-      "fuente": "Banco Central de Chile vía mindicador.cl"
+      "valor": 71649.0,
+      "fecha": "2026-07-06",
+      "fuente": "BCCh (06-jul-2026)",
+      "mock": true
     },
     "tpm": {
       "label": "TPM (Tasa Política Mon.)",
