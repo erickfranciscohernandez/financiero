@@ -1,0 +1,15 @@
+{
+  "fecha": "2026-12-03T18:00:55.293477",
+  "total_alertas": 1,
+  "alertas_criticas": 1,
+  "alertas_altas": 0,
+  "alertas": [
+    {
+      "titulo": "Litio carbonato rebota a USD 17.200/t: reactivación de demanda china y recorte de oferta en Australia elevan precio",
+      "seccion": "economia_global",
+      "score": 9,
+      "nivel": "🔴 CRÍTICO",
+      "enlace": "https://www.reuters.com/business/energy"
+    }
+  ]
+}
