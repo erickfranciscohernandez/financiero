@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-04T10:11:34.178383",
+  "fecha": "2026-12-04T20:40:01.173114",
   "version": "v6-sii",
   "indicadores": {
     "uf": {
@@ -23,8 +23,9 @@
       "unidad": "%",
       "tipo": "tasa",
       "valor": 4.5,
-      "fecha": "2026-12-04",
-      "fuente": "Banco Central de Chile vía mindicador.cl"
+      "fecha": "2026-07-06",
+      "fuente": "BCCh SI3 (06-jul-2026)",
+      "mock": true
     },
     "usd_clp": {
       "label": "Dólar observado",
