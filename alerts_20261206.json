@@ -1,22 +1,22 @@
 {
-  "fecha": "2026-12-06T01:35:42.621031",
+  "fecha": "2026-12-06T13:10:59.552725",
   "total_alertas": 2,
   "alertas_criticas": 2,
   "alertas_altas": 0,
   "alertas": [
     {
-      "titulo": "Cobre supera USD 5.10/lb: déficit estructural de oferta dispara precio a nuevo máximo histórico",
-      "seccion": "economia_global",
+      "titulo": "Cumbre de Shanghai: China, Rusia e Irán firman acuerdo de pagos en yuan para eludir el sistema SWIFT",
+      "seccion": "geopolitica",
       "score": 9,
       "nivel": "🔴 CRÍTICO",
-      "enlace": "https://www.bloomberg.com/commodities"
+      "enlace": "https://www.reuters.com"
     },
     {
-      "titulo": "Reforma tributaria en debate: Hacienda propone royalty minero adicional del 2% sobre cobre sobre USD 4.50/lb",
+      "titulo": "Dólar observado cierra la semana en $891 en Chile: cobre fuerte y expectativa de recorte Fed aprecian el peso",
       "seccion": "economia_chile",
       "score": 9,
       "nivel": "🔴 CRÍTICO",
-      "enlace": "https://www.latercera.com"
+      "enlace": "https://www.df.cl"
     }
   ]
 }
