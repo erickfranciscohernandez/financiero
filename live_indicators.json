@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-16T22:59:18.863927",
+  "fecha": "2026-12-17T05:33:41.125941",
   "version": "v6-sii",
   "indicadores": {
     "uf": {
@@ -23,7 +23,7 @@
       "unidad": "%",
       "tipo": "tasa",
       "valor": 4.75,
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "fuente": "Banco Central de Chile vía mindicador.cl"
     },
     "usd_clp": {
