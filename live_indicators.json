@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-17T05:33:41.125941",
+  "fecha": "2026-12-17T15:00:10.169792",
   "version": "v6-sii",
   "indicadores": {
     "uf": {
@@ -14,17 +14,19 @@
       "label": "UTM",
       "unidad": "$",
       "tipo": "precio",
-      "valor": 72802.0,
-      "fecha": "2026-12-01",
-      "fuente": "Banco Central de Chile vía mindicador.cl"
+      "valor": 71649.0,
+      "fecha": "2026-07-06",
+      "fuente": "BCCh (06-jul-2026)",
+      "mock": true
     },
     "tpm": {
       "label": "TPM (Tasa Política Mon.)",
       "unidad": "%",
       "tipo": "tasa",
-      "valor": 4.75,
-      "fecha": "2026-12-17",
-      "fuente": "Banco Central de Chile vía mindicador.cl"
+      "valor": 4.5,
+      "fecha": "2026-07-06",
+      "fuente": "BCCh SI3 (06-jul-2026)",
+      "mock": true
     },
     "usd_clp": {
       "label": "Dólar observado",
