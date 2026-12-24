@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-24T00:09:24.380188",
+  "fecha": "2026-12-24T11:19:24.022672",
   "version": "v6-sii",
   "indicadores": {
     "uf": {
@@ -22,10 +22,9 @@
       "label": "TPM (Tasa Política Mon.)",
       "unidad": "%",
       "tipo": "tasa",
-      "valor": 4.5,
-      "fecha": "2026-07-06",
-      "fuente": "BCCh SI3 (06-jul-2026)",
-      "mock": true
+      "valor": 4.75,
+      "fecha": "2026-12-24",
+      "fuente": "Banco Central de Chile vía mindicador.cl"
     },
     "usd_clp": {
       "label": "Dólar observado",
