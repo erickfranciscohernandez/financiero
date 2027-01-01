@@ -1,5 +1,5 @@
 {
-  "fecha": "2027-01-01T01:19:29.016689",
+  "fecha": "2027-01-01T12:29:50.734198",
   "version": "v6-sii",
   "indicadores": {
     "uf": {
@@ -14,8 +14,8 @@
       "label": "UTM",
       "unidad": "$",
       "tipo": "precio",
-      "valor": 72802.0,
-      "fecha": "2026-12-01",
+      "valor": 73239.0,
+      "fecha": "2027-01-01",
       "fuente": "Banco Central de Chile vía mindicador.cl"
     },
     "tpm": {
